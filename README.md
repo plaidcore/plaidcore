@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hey there, I'm Pedro Briceño
 
-<!--
-**plaidcore/plaidcore** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Engineer interested in building things that solve problems.
 
-Here are some ideas to get you started:
+### Projects I have built
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **[MasonryGrid](https://masonrygrid.vercel.app)** — A masonry grid for every framework.
+- **[SetupLab](https://setup-lab.app)** — Check what you can run.
+
+### Find me around the web
+
+- [Portfolio](https://plaidcore.com)
+- [LinkedIn](https://www.linkedin.com/)
